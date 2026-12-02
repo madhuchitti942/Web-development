@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LaunchUp - Startup Landing Page</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fc;
+        }
+        header {
+            background-color: #172554;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+        .hero {
+            background-color: #2563eb;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .hero h1 {
+            font-size: 40px;
+        }
+        button {
+            background-color: #facc15;
+            color: black;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+        section h2 {
+            color: #172554;
+        }
+        .services {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background-color: white;
+            padding: 25px;
+            width: 220px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #cccccc;
+        }
+        .card h3 {
+            color: #2563eb;
+        }
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+            }
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+            .hero h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>LaunchUp</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section id="home" class="hero">
+
+        <h1>Build Your Dreams With LaunchUp</h1>
+        <p>
+            We help new businesses grow with smart
+            technology and creative ideas.
+        </p>
+        <button>Get Started</button>
+    </section>
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            LaunchUp is a startup company that helps
+            businesses develop and grow. Our goal is
+            to turn creative ideas into successful projects.
+        </p>
+    </section>
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>We create modern and responsive websites.</p>
+            </div>
+            <div class="card">
+                <h3>Digital Marketing</h3>
+                <p>We help businesses reach more customers.</p>
+            </div>
+            <div class="card">
+                <h3>Creative Design</h3>
+                <p>We design attractive and user-friendly pages.</p>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: launchup@gmail.com</p>
+        <p>Phone: 9876543210</p>
+        <button>Contact Now</button>
+    </section>
+    <footer>
+        <p>©️ 2026 LaunchUp. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
